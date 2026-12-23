@@ -1,0 +1,65 @@
+
+This directory is intended for PlatformIO Test Runner and project tests.
+
+Unit Testing is a software testing method by which individual units of
+source code, sets of one or more MCU program modules together with associated
+control data, usage procedures, and operating procedures, are tested to
+determine whether they are fit for use. Unit testing finds problems early
+in the development cycle.
+
+More information about PlatformIO Unit Testing:
+- https://docs.platformio.org/en/latest/advanced/unit-testing/index.html
+
+PINOUT
+
+EN
+VP   (GPIO36)
+VN   (GPIO39)
+D34  (GPIO34)
+D35  (GPIO35)
+D32  (GPIO32)
+D33  (GPIO33)
+D25  (GPIO25)
+D26  (GPIO26)
+D27  (GPIO27)
+D14  (GPIO14)
+D12  (GPIO12)
+D13  (GPIO13)
+GND
+VIN
+
+D23  (GPIO23)
+D22  (GPIO22)
+TX0  (GPIO1)
+RX0  (GPIO3)
+D21  (GPIO21)
+D19  (GPIO19)
+D18  (GPIO18)
+D5   (GPIO5)
+TX2  (GPIO17)
+RX2  (GPIO16)
+D4   (GPIO4)
+D2   (GPIO2)
+D15  (GPIO15)
+GND
+3V3
+
+======SAFE PINS (Input/Output)======
+
+D25
+D26
+D27
+D32
+D33
+D18
+D19
+D21
+D22
+D23
+
+Development Note
+# To include OTA later
+# Secure OTA Authentication
+# MQTT ??
+
+
